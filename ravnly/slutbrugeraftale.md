@@ -7,7 +7,7 @@ title: slutbrugeraftale
 Version [1.0] · gældende fra [dato]
 
 ## 1. Parterne og aftalen
-Denne aftale gælder mellem dig ("du") og [dit navn], [CVR-nr. for din enkeltmandsvirksomhed], [adresse] ("vi") om brugen af
+Denne aftale gælder mellem dig ("du") og Walz Studio (enkeltmandsvirksomhed), CVR-nr. [CVR-nr.], [adresse] ("vi") om brugen af
 programmet Ravnly – lokal mødetransskribering med AI ("Ravnly"). Du accepterer aftalen, når du
 installerer eller bruger Ravnly.
 
@@ -95,8 +95,8 @@ Aftalen ophører, hvis du sletter Ravnly, når et abonnement udløber uden forny
 væsentligt misligholder aftalen. Dine egne filer bliver på din computer.
 
 ## 10. Lovvalg og tvister
-Aftalen er underlagt dansk ret. Tvister afgøres ved [Københavns Byret]. Som forbruger kan du
+Aftalen er underlagt dansk ret. Tvister afgøres af de danske domstole. Som forbruger kan du
 også klage til Nævnenes Hus eller EU's onlineklageportal.
 
 ## 11. Kontakt
-[Udbyder] · [e-mail] · [hjemmeside]
+Walz Studio · [e-mail] · https://pederstudio.github.io/ravnly/

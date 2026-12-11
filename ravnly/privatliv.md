@@ -12,7 +12,7 @@ aldrig computeren på grund af Ravnly, og vi kan ikke se dem. Ravnly har ingen k
 reklamer og sender ingen brugsstatistik.
 
 ## Dataansvarlig
-[dit navn], [CVR-nr.], [adresse], [e-mail] er dataansvarlig for de få oplysninger, der beskrives
+Walz Studio (enkeltmandsvirksomhed), CVR-nr. [CVR-nr.], [adresse], [e-mail] er dataansvarlig for de få oplysninger, der beskrives
 nedenfor. For indholdet af dine møder er du selv dataansvarlig – vi behandler det ikke.
 
 ## Hvad der bliver på din Mac
@@ -49,4 +49,4 @@ de oplysninger, vi behandler om dig. Kontakt os på [e-mail]. Du kan klage til D
 
 ## Ændringer
 Vi opdaterer politikken, når Ravnly ændres. Væsentlige ændringer oplyses i Ravnly eller på
-[hjemmeside].
+https://pederstudio.github.io/ravnly/.
